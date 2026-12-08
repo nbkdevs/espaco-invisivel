@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "espaco-invisivel"
+version = "1.0.0"
+description = "Espaço invisível para copiar: gere, detecte, revele e remova caracteres invisíveis Unicode (Hangul Filler, largura zero, braille vazio). Biblioteca + CLI sem dependências."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Fonte de Letra", email = "nbkdevs@gmail.com" }]
+requires-python = ">=3.8"
+keywords = ["espaco invisivel", "espaço invisível", "invisible character", "zero width space", "hangul filler", "blank text", "unicode", "nick"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Natural Language :: Portuguese (Brazilian)",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://fontedeletra.com/espaco-invisivel/"
+Source = "https://github.com/nbkdevs/espaco-invisivel"
+Issues = "https://github.com/nbkdevs/espaco-invisivel/issues"
+
+[project.scripts]
+espaco-invisivel = "espaco_invisivel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+espaco_invisivel = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,42 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "espaco_invisivel"
+
+USO = <<~TXT
+  espaco-invisivel #{EspacoInvisivel::VERSION}
+  Uso:
+    espaco-invisivel gerar [quantidade] [tipo] [-n]   ex.: gerar 5 braille (-n: sem quebra de linha)
+    espaco-invisivel detectar "texto"
+    espaco-invisivel revelar "texto"
+    espaco-invisivel remover "texto"
+    espaco-invisivel tipos
+  O texto também pode vir da entrada padrão.
+TXT
+
+cmd, *rest = ARGV
+sem_quebra = !rest.delete("-n").nil?
+texto = -> { rest.empty? ? ($stdin.tty? ? "" : $stdin.read.chomp) : rest.join(" ") }
+
+begin
+  case cmd
+  when "gerar"
+    print EspacoInvisivel.gerar(Integer(rest[0] || 1), rest[1] || "hangul")
+    puts unless sem_quebra
+  when "detectar"
+    hits = EspacoInvisivel.detectar(texto.call)
+    puts "Nenhum caractere invisível encontrado." if hits.empty?
+    hits.each { |i, c, n| puts format("%5d  %-8s %s", i, c, n) }
+  when "revelar" then puts EspacoInvisivel.revelar(texto.call)
+  when "remover" then puts EspacoInvisivel.remover(texto.call)
+  when "tipos"
+    EspacoInvisivel::TYPES.each_value { |t| puts format("%-12s %-8s %-26s %s", t.id, t.label, t.name, t.note) }
+  when "-v", "--version" then puts EspacoInvisivel::VERSION
+  else
+    puts USO
+    exit(cmd.nil? || %w[-h --help].include?(cmd) ? 0 : 1)
+  end
+rescue ArgumentError => e
+  warn "erro: #{e.message}"
+  exit 1
+end
