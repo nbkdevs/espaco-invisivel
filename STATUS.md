@@ -22,3 +22,29 @@ Local checks: pytest 11 pass, `python -m build` + `twine check` PASSED, wheel in
 ## Re-check (9 Dec 2026, PKT)
 - Row 16 PyPI Stats: Live (page shows espaco-invisivel). Site link = "Home page" -> /espaco-invisivel/ (no rel = dofollow). Client sheet row 16 set to Live.
 Client sheet totals: 12 Live, 2 Pending Review (Firefox, Libraries.io).
+
+## Auto-indexed pages added (9 Dec 2026, PKT)
+PyPI `espaco-invisivel`, gem `espaco-invisivel` and GitHub repo nbkdevs/espaco-invisivel were picked up automatically by these sites. All are Live in the client sheet.
+
+| Sheet row | Platform | Item URL | Site link -> /espaco-invisivel/ | rel |
+|---|---|---|---|---|
+| 19 | jsDelivr (GitHub) | https://www.jsdelivr.com/package/gh/nbkdevs/espaco-invisivel | yes | nofollow |
+| 26 | Socket Dev (PyPI) | https://socket.dev/pypi/package/espaco-invisivel | yes | nofollow ugc |
+| 27 | Socket Dev (RubyGems) | https://socket.dev/rubygems/package/espaco-invisivel | yes | nofollow ugc |
+| 31 | deps.dev (PyPI) | https://deps.dev/pypi/espaco-invisivel | yes | nofollow |
+| 32 | deps.dev (RubyGems) | https://deps.dev/rubygems/espaco-invisivel | yes | nofollow |
+| 35 | Ecosyste.ms Packages (PyPI) | https://packages.ecosyste.ms/registries/pypi.org/packages/espaco-invisivel | yes (Homepage) | nofollow |
+| 36 | Ecosyste.ms Packages (RubyGems) | https://packages.ecosyste.ms/registries/rubygems.org/packages/espaco-invisivel | yes | README anchor none (dofollow); Homepage nofollow |
+| 38 | Safety DB | https://data.safetycli.com/packages/pypi/espaco-invisivel/ | yes | noopener noreferrer (dofollow) |
+| 39 | piwheels | https://www.piwheels.org/project/espaco-invisivel/ | no (PyPI only) | - |
+| 40 | RubyDoc.info | https://www.rubydoc.info/gems/espaco-invisivel | yes | none (dofollow) |
+| 41 | Ruby Toolbox | https://www.ruby-toolbox.com/projects/espaco-invisivel | yes | Homepage button none (dofollow); README anchors nofollow |
+| 43 | Snyk (pip) | https://security.snyk.io/package/pip/espaco-invisivel | no | - |
+| 44 | Snyk (RubyGems) | https://security.snyk.io/package/rubygems/espaco-invisivel | no | - |
+| 45 | pepy.tech | https://pepy.tech/projects/espaco-invisivel | no (PyPI only) | - |
+| 46 | BestGems | https://bestgems.org/gems/espaco-invisivel | no (RubyGems only) | - |
+| 50 | Aikido Intel (RubyGems) | https://intel.aikido.dev/packages/rubygems/espaco-invisivel | no | - |
+| 54 | Ecosyste.ms Repos | https://repos.ecosyste.ms/hosts/GitHub/repositories/nbkdevs%2Fespaco-invisivel | no | - |
+
+Checked, nothing for this page: PyDigger (404), gem.wtf (404), Gemdocs (browser check / subpages 404), Aikido PyPI (not found), Anaconda (search only).
+Client sheet totals: 53 platform rows = 51 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14).
