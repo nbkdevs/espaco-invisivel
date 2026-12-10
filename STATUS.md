@@ -42,3 +42,8 @@ PyPI `espaco-invisivel`, gem `espaco-invisivel` and GitHub repo nbkdevs/espaco-i
 Checked, nothing for this page: PyDigger (404), gem.wtf (404), Gemdocs (browser check / subpages 404), Aikido PyPI (not found), Anaconda (search only).
 Removed (9 Dec 2026, PKT, approved by Nazzal): the auto-indexed rows that did not link to fontedeletra.com (piwheels, Snyk, pepy.tech, BestGems, Bundlephobia, npmgraph, Aikido Intel, Ecosyste.ms Repos) were deleted from the client sheet.
 Client sheet totals: 38 platform rows = 36 Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Auto-indexed entries kept: 24 (rows 17-40).
+
+## Re-check (10 Dec 2026, 4:23 PM PKT)
+- Row 38 Safety DB: the URL now 302-redirects from data.safetycli.com to https://getsafety.com/packages/pypi/espaco-invisivel. The page loads and still links to /espaco-invisivel/ ("Package homepage", rel="noopener noreferrer"). Sheet URL not changed.
+- PyPI, RubyGems, PyPI Stats, jsDelivr gh, Socket (PyPI/RubyGems), deps.dev (PyPI/RubyGems), Ecosyste.ms (PyPI/RubyGems), RubyDoc.info, Ruby Toolbox: all load and still link to the site.
+Client sheet totals: 39 platform rows = 37 marked Live, 2 Pending Review (Firefox row 4, Libraries.io row 14). Of the 37 Live, npm.io (row 15) is broken (404).
