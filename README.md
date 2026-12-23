@@ -71,3 +71,15 @@ Generate, detect, reveal and strip invisible Unicode characters (Hangul Filler, 
 ## Licença
 
 MIT © Fonte de Letra
+
+## Related Packages & Mirrors
+
+The same Unicode text tools are also available on these pages:
+
+- GitHub: [letras-diferentes](https://github.com/nbkdevs/letras-diferentes) (JavaScript library and CLI), [letras-diferentes-go](https://github.com/nbkdevs/letras-diferentes-go) (Go package and CLI), [nomes-personalizados](https://github.com/nbkdevs/nomes-personalizados) (Rust crate and PHP package), [fontes-para-instagram](https://github.com/nbkdevs/fontes-para-instagram) and [espaco-invisivel](https://github.com/nbkdevs/espaco-invisivel)
+- Editors and docs: [VS Code Marketplace extension](https://marketplace.visualstudio.com/items?itemName=nbkdevs.letras-diferentes) and [Context7 documentation](https://context7.com/nbkdevs/letras-diferentes)
+- Package registries: [Dart package on pub.dev](https://pub.dev/packages/letras_diferentes), [Go module on pkg.go.dev](https://pkg.go.dev/github.com/nbkdevs/letras-diferentes-go) and [.NET package on NuGet](https://www.nuget.org/packages/FonteDeLetra.NomesPersonalizados)
+- Mirrors: [GitLab mirror](https://gitlab.com/nbkdevs/letras-diferentes) and [Bitbucket mirror](https://bitbucket.org/nbkdevs/nomes-personalizados)
+- npm stats: [npm trends](https://npmtrends.com/letras-diferentes) and [npm.io](https://npm.io/package/letras-diferentes)
+
+Online generator: [Letras Diferentes](https://fontedeletra.com/letras-diferentes/).
